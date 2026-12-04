@@ -365,7 +365,7 @@ const SHOW_NAMES = false;
 const GRID_ROWS = 2;
 const GRID_ROWS_PORTRAIT = 0;
 /* 手機直式（畫面寬度 480 以下）一排放幾個圖示：2 = 固定 2 個一排；0 = 依畫面自動決定 */
-const PHONE_PORTRAIT_COLS = 2;
+const PHONE_PORTRAIT_COLS = 2;   // 圖示數量排不滿時（例如 9 個）會自動改排，例如 3×3
 
 /* 版面用的圖（已內嵌在本檔最下面）：背景、標誌、「網頁版」牌子、看板底圖 */
 const ART = { bg: "bg.jpg", logo: "logo.png", pill: "pill.png", board: "board.png" };
@@ -449,12 +449,12 @@ const UNITS = [
   {
     name: "迪諾文字大尋寶",
     icon: "迪諾文字大尋寶_tw.png",
-    /* 目前沒有正式網頁版網址，先連到 GitHub Pages 預覽版（開啟後要再登入一次） */
-    course: "https://claudecat30-sys.github.io/dino-word-hunt-tw/",
+    course: "https://dino-word-hunt-tw.dinoailearning.com/",
     intro: INTRO + "word-hunt-intro/",
   },
   {
     name: "See It and Say It（老師完整版）",
+    hidden: true,          /* 暫時隱藏：要顯示時把這一行刪掉，或改成 false */
     icon: "SeeItAndSayIt(老師完整版)1-6.png",
     /* 目前是 GitHub Pages 預覽版 */
     course: "https://claudecat30-sys.github.io/SeeItAndSayIt/",
@@ -550,7 +550,7 @@ function buildGrid() {
   const grid = $("grid");
   grid.textContent = "";
   grid.classList.toggle("named", SHOW_NAMES);
-  UNITS.forEach((u, i) => {
+  UNITS.filter((u) => !u.hidden).forEach((u, i) => {
     const li = document.createElement("li");
     li.className = "card";
     li.style.setProperty("--i", i);
@@ -611,7 +611,7 @@ function fitGrid() {
   const W = (main.clientWidth - 4) * fill, H = (main.clientHeight - 16) * (phone ? 1 : small ? 0.96 : (fill + 1) / 2);
   const portrait = window.innerHeight > window.innerWidth;
   const fixedRows = portrait ? GRID_ROWS_PORTRAIT : GRID_ROWS;
-  const phoneCols = portrait && window.innerWidth <= 480 ? Math.min(PHONE_PORTRAIT_COLS, n) : 0;
+  const phoneCols = portrait && window.innerWidth <= 480 && PHONE_PORTRAIT_COLS && n % PHONE_PORTRAIT_COLS === 0 ? PHONE_PORTRAIT_COLS : 0;   // 排不滿（最後一排會落單）時改用自動
   let best = { u: 0, cols: 1, score: 0 };
   for (let cols = 1; cols <= n; cols++) {
     if (fixedRows && cols !== Math.ceil(n / fixedRows)) continue;
