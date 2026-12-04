@@ -103,14 +103,6 @@ var INTRO_DATA = {
       chips: [['📅', '學習天數和上線時間', 'Study days and time online'], ['🎯', '能力分析圖', 'Skills chart'], ['📈', '成長曲線', 'Progress curve']],
       talk: [['g', '你學了幾天、練了幾次，這裡都有紀錄。', 'How many days you studied and how often you practised are all recorded here.'], ['b', '還有能力分析圖！', 'There is a skills chart too!'], ['g', '對，哪裡要加強，一看就知道。', 'Yes. You can see at a glance what needs more work.']] },
 
-    { id: 'teacher', ic: 'teacher-books', c1: '#d2f1c4', c2: '#2a8f3a',
-      t: { zh: '老師上課也好用', en: 'Made for teachers too' },
-      p: { zh: '老師有上課專用的畫面：照每一次課的進度排好教材，還有隨機點名和計時器。正式教案把每一堂課的步驟排好，照著上就可以；教師手冊也收在裡面，隨時可以查。',
-           en: 'Teachers have their own classroom screen. The materials are arranged for each class, and there is a random name picker and a timer. The lesson plans lay out the steps of every class, ready to follow, and the teacher\'s manual is built in for quick reference.' },
-      shots: [{ f: 'classroom', zh: '上課用', en: 'Classroom screen' }, { f: 'lesson', zh: '正式教案', en: 'Lesson plans' }, { f: 'tm', zh: '教師手冊', en: 'Teacher\'s manual' }],
-      chips: [['🏫', '上課專用畫面', 'A screen for class time'], ['📋', '正式教案', 'Ready-made lesson plans'], ['📔', '教師手冊', 'Teacher\'s manual']],
-      talk: [['b', '老師上課也用這個嗎？', 'Does my teacher use this in class too?'], ['g', '對，每一次課的教材都排好了。', 'Yes. The materials for every class are ready.'], ['b', '還有隨機點名和計時器呢！', 'And there is a name picker and a timer!']] },
-
     { id: 'lang', ic: 'translate', c1: '#bfeaf5', c2: '#0b7285',
       t: { zh: '中文、英文介面都有', en: 'Chinese and English interface' },
       p: { zh: '介面可以在中文和英文之間切換，也可以打開翻譯對照。平板、電腦、手機都能用，在學校上課、回家練習都是同一套。',
