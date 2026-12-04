@@ -14,6 +14,7 @@
 | `word-hunt-intro/` | 迪諾文字大尋寶 · 特色介紹(繁體、简体、英文、日文共六頁,預錄語音) | 2026-11-25 | `https://claudecat30-sys.github.io/dino-ai-pages/word-hunt-intro/` |
 | `sis-teacher-manual-sc/` | See It and Say It 教师手册(简中英,共 12 级;需登入;预录语音尚未上传) | 2026-11-26 | `https://claudecat30-sys.github.io/dino-ai-pages/sis-teacher-manual-sc/` |
 | `jack-of-english-teacher-manual-sc/` | Jack-of-English 教师手册(简中英,共 4 级;需登入;朗读使用浏览器内建语音) | 2026-11-26 | `https://claudecat30-sys.github.io/dino-ai-pages/jack-of-english-teacher-manual-sc/` |
+| `web-park/` | DINO AI遊學樂園 網頁版(繁體;登入後點圖示進入各課程網頁、點書本看功能介紹;單一檔案,圖片已內嵌) | 2026-12-04 | `https://claudecat30-sys.github.io/dino-ai-pages/web-park/` |
 
 ## 發布設定
 
