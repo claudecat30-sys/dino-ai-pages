@@ -144,7 +144,7 @@
 
 - `index.html`:頁面本體。右上角切換「閱讀版/動畫版」與中文、英文;也可以用網址參數指定:`?lang=zh`、`?lang=en`,加 `&view=anim` 直接開動畫版。動畫版的控制列有「全螢幕」按鈕(不支援全螢幕的瀏覽器改成蓋滿整個視窗)。
 - `content.js`:兩種語言的全部文字。`img/`:課程實際畫面、十二級封面與課程的美術素材(webp)。`audio/`:132 句預錄語音(mp3,中文 66、英文 66)與索引 `index.js`。四者必須在同一層。
-- 語音沿用 See It and Say It 課程的設定:中文一律 Azure `zh-TW-HsiaoChenNeural`(課程的中文只有這一個聲音,動畫版兩個角色的中文都是它);英文旁白 `en-US-AmberNeural`、女孩 `en-US-AnaNeural`、男孩 `en-US-BrandonNeural`(語速放慢 10%、音調加高 12%)。中文句裡的英文(Dino、See It and Say It、GEPT)由英文旁白的聲音念,整句是一個音檔。
+- 語音:旁白沿用 See It and Say It 課程的設定,中文 Azure `zh-TW-HsiaoChenNeural`、英文 `en-US-AmberNeural`。動畫版對話:導覽員(小女生)中文 `zh-TW-HsiaoYuNeural`(語速放慢 5%、音調加高 12%)、英文 `en-US-AnaNeural`;小朋友(小男生)中文 `zh-TW-YunJheNeural`(音調加高 18%)、英文 `en-US-BrandonNeural`(語速放慢 10%、音調加高 12%)。台灣中文沒有兒童聲音,所以用調高音調的做法。中文句裡的英文(Dino、See It and Say It、GEPT)由同一個角色的英文聲音念,整句是一個音檔。
 - **頁面不使用瀏覽器內建語音**:找不到音檔的句子只會照字數停一下再往下走。
 - 實際畫面都取自第七級(S7)的課程頁。
 - 頁面沒有對外連結,也不依賴其他網站或儲存庫。
