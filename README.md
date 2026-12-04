@@ -15,6 +15,7 @@
 | `sis-teacher-manual-sc/` | See It and Say It 教师手册(简中英,共 12 级;需登入;预录语音尚未上传) | 2026-11-26 | `https://claudecat30-sys.github.io/dino-ai-pages/sis-teacher-manual-sc/` |
 | `jack-of-english-teacher-manual-sc/` | Jack-of-English 教师手册(简中英,共 4 级;需登入;朗读使用浏览器内建语音) | 2026-11-26 | `https://claudecat30-sys.github.io/dino-ai-pages/jack-of-english-teacher-manual-sc/` |
 | `web-park/` | DINO AI遊學樂園 網頁版(繁體;登入後點圖示進入各課程網頁、點書本看功能介紹;單一檔案,圖片已內嵌) | 2026-12-04 | `https://claudecat30-sys.github.io/dino-ai-pages/web-park/` |
+| `sis-intro/` | Dino 玩英語(See It and Say It) · 功能介紹(繁體中文、英文切換;閱讀版、動畫版;預錄語音) | 2026-12-04 | `https://claudecat30-sys.github.io/dino-ai-pages/sis-intro/` |
 
 ## 發布設定
 
@@ -138,3 +139,14 @@
 - 沒有預錄語音,朗讀按鈕使用瀏覽器內建語音。
 - 頁面沒有對外連結,也不依賴其他網站或儲存庫。
 - iPhone / iPad:**尚未在實機上測試。**
+
+## sis-intro
+
+- `index.html`:頁面本體。右上角切換「閱讀版/動畫版」與中文、英文;也可以用網址參數指定:`?lang=zh`、`?lang=en`,加 `&view=anim` 直接開動畫版。動畫版的控制列有「全螢幕」按鈕(不支援全螢幕的瀏覽器改成蓋滿整個視窗)。
+- `content.js`:兩種語言的全部文字。`img/`:課程實際畫面、十二級封面與課程的美術素材(webp)。`audio/`:142 句預錄語音(mp3,中文 71、英文 71)與索引 `index.js`。四者必須在同一層。
+- 語音沿用 See It and Say It 課程的設定:中文一律 Azure `zh-TW-HsiaoChenNeural`(課程的中文只有這一個聲音,動畫版兩個角色的中文都是它);英文旁白 `en-US-AmberNeural`、女孩 `en-US-AnaNeural`、男孩 `en-US-BrandonNeural`(語速放慢 10%、音調加高 12%)。中文句裡的英文(Dino、See It and Say It、GEPT)由英文旁白的聲音念,整句是一個音檔。
+- **頁面不使用瀏覽器內建語音**:找不到音檔的句子只會照字數停一下再往下走。
+- 實際畫面都取自第七級(S7)的課程頁。
+- 頁面沒有對外連結,也不依賴其他網站或儲存庫。
+- 這個資料夾由 See It and Say It 專案的 `_work_intro/deliver_intro.js` 產生,要改請改來源後重新交付,不要直接改這裡。
+- 音檔沒有人工試聽。沒有在實機(平板、iPhone、安卓)上測試。
