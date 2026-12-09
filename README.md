@@ -16,6 +16,7 @@
 | `jack-of-english-teacher-manual-sc/` | Jack-of-English 教师手册(简中英,共 4 级;需登入;朗读使用浏览器内建语音) | 2026-11-26 | `https://claudecat30-sys.github.io/dino-ai-pages/jack-of-english-teacher-manual-sc/` |
 | `web-park/` | DINO AI遊學樂園 網頁版(繁體;登入後點圖示進入各課程網頁、點書本看功能介紹;單一檔案,圖片已內嵌) | 2026-12-04 | `https://claudecat30-sys.github.io/dino-ai-pages/web-park/` |
 | `sis-intro/` | Dino 玩英語(See It and Say It) · 功能介紹(繁體中文、英文切換;閱讀版、動畫版;預錄語音) | 2026-12-04 | `https://claudecat30-sys.github.io/dino-ai-pages/sis-intro/` |
+| `logic-island-intro/` | DINO挑戰邏輯島 · 特色介紹(繁體、简体各有動畫版與閱讀版,共四頁;動畫版有預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-09 | `https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/` |
 
 ## 發布設定
 
@@ -150,3 +151,21 @@
 - 頁面沒有對外連結,也不依賴其他網站或儲存庫。
 - 這個資料夾由 See It and Say It 專案的 `_work_intro/deliver_intro.js` 產生,要改請改來源後重新交付,不要直接改這裡。
 - 音檔沒有人工試聽。沒有在實機(平板、iPhone、安卓)上測試。
+
+## logic-island-intro
+
+### 連結
+
+| 頁面 | 檔案 | 線上觀看 |
+|---|---|---|
+| 繁體中文 · 動畫版 | `index.html` | https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/ |
+| 繁體中文 · 閱讀版 | `read.html` | https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/read.html |
+| 简体中文 · 动画版 | `cn.html` | https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/cn.html |
+| 简体中文 · 阅读版 | `cn-read.html` | https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/cn-read.html |
+
+- 四個頁面都是單一檔案(5～12 MB),圖片與音檔已內嵌,不需要其他檔案;四頁之間沒有互相連結的按鈕,檔名不要改,否則已發出去的連結會失效。不用登入。
+- 語音:動畫版為 Azure 預錄語音,繁體 `zh-TW-HsiaoChenNeural`(114 句)、简体 `zh-CN-XiaoxiaoNeural`(115 句),語速 -10%,播放時 1.2 倍速。
+- 简体頁的用語已改成大陸習慣說法,截圖取自简体版遊戲。
+- 課程本體在另外兩個儲存庫:繁體 `https://github.com/claudecat30-sys/dino-challenge-logic-island`、简体 `https://github.com/claudecat30-sys/dino-challenge-logic-island-cn`(開啟時需登入)。
+- 頁面沒有對外連結,也不依賴其他網站或儲存庫。
+- 沒有在實機(平板、iPhone、安卓)上測試。
