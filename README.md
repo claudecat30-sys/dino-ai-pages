@@ -17,6 +17,9 @@
 | `web-park/` | DINO AI遊學樂園 網頁版(繁體;登入後點圖示進入各課程網頁、點書本看功能介紹;單一檔案,圖片已內嵌) | 2026-12-04 | `https://claudecat30-sys.github.io/dino-ai-pages/web-park/` |
 | `sis-intro/` | Dino 玩英語(See It and Say It) · 功能介紹(繁體中文、英文切換;閱讀版、動畫版;預錄語音) | 2026-12-04 | `https://claudecat30-sys.github.io/dino-ai-pages/sis-intro/` |
 | `logic-island-intro/` | DINO挑戰邏輯島 · 特色介紹(繁體、简体各有動畫版與閱讀版,共四頁;動畫版有預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-09 | `https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/` |
+| `smart-treasure-hunt-intro/` | DINO益智尋寶 · 特色介紹影片(繁體;迪諾與兔兔對話,預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-23 | `https://claudecat30-sys.github.io/dino-ai-pages/smart-treasure-hunt-intro/` |
+| `way-home-intro/` | 迪諾動腦走回家 · 特色介紹影片(繁體;迪諾與兔兔對話,預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-23 | `https://claudecat30-sys.github.io/dino-ai-pages/way-home-intro/` |
+| `moving-day-intro/` | 迪諾搬家動動腦 · 特色介紹影片(繁體;迪諾與兔兔對話,預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-23 | `https://claudecat30-sys.github.io/dino-ai-pages/moving-day-intro/` |
 
 ## 發布設定
 
@@ -169,3 +172,21 @@
 - 課程本體在另外兩個儲存庫:繁體 `https://github.com/claudecat30-sys/dino-challenge-logic-island`、简体 `https://github.com/claudecat30-sys/dino-challenge-logic-island-cn`(開啟時需登入)。
 - 頁面沒有對外連結,也不依賴其他網站或儲存庫。
 - 沒有在實機(平板、iPhone、安卓)上測試。
+
+## smart-treasure-hunt-intro、way-home-intro、moving-day-intro
+
+### 連結
+
+| 頁面 | 資料夾 | 線上觀看 |
+|---|---|---|
+| DINO益智尋寶 · 特色介紹影片 | `smart-treasure-hunt-intro/` | https://claudecat30-sys.github.io/dino-ai-pages/smart-treasure-hunt-intro/ |
+| 迪諾動腦走回家 · 特色介紹影片 | `way-home-intro/` | https://claudecat30-sys.github.io/dino-ai-pages/way-home-intro/ |
+| 迪諾搬家動動腦 · 特色介紹影片 | `moving-day-intro/` | https://claudecat30-sys.github.io/dino-ai-pages/moving-day-intro/ |
+
+- 三個資料夾各介紹一個獨立的遊戲 APP,互不相依。每個資料夾只有一個 `index.html`(4～8 MB),圖片與音檔已內嵌,不需要其他檔案。不用登入。
+- 頁面是迪諾和兔兔對話的影片式網頁(繁體中文),開啟後按左下角的播放鈕開始播放。只有動畫版,沒有閱讀版。
+- 語音:Azure 預錄語音,迪諾 `zh-TW-YunJheNeural`、兔兔 `zh-TW-HsiaoChenNeural`,語速 -10%,播放時 1.2 倍速。`smart-treasure-hunt-intro` 94 段;`way-home-intro` 與 `moving-day-intro` 各內嵌同一批 58 段(原本是兩個遊戲合在一支影片,已拆成各一支)。找不到音檔的句子會退回瀏覽器內建語音。
+- 截圖取自修正後的遊戲。
+- 這裡只放功能說明,遊戲 APP 本體不在這個儲存庫。
+- 頁面沒有對外連結,也不依賴其他網站或儲存庫。
+- 沒有在實機(平板、iPhone、安卓)上測試。音檔沒有逐句人工試聽。
