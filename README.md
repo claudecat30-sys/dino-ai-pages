@@ -168,7 +168,7 @@
 | 简体中文 · 阅读版 | `cn-read.html` | https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/cn-read.html |
 
 - 動畫版與閱讀版可互相切換(2026-12-24 加上):動畫版的開始畫面右上角、播放列右邊各有一顆「閱讀版」按鈕;閱讀版標題區的標籤下面有一顆「動畫版」按鈕。繁體兩頁互連(`index.html` ⇄ `read.html`),简体兩頁互連(`cn.html` ⇄ `cn-read.html`)。按鈕靠檔名互連,四個檔案要放在同一個資料夾,不要改名。
-- 四個頁面都是單一檔案(5～12 MB),圖片與音檔已內嵌,不需要其他檔案;四頁之間沒有互相連結的按鈕,檔名不要改,否則已發出去的連結會失效。不用登入。
+- 四個頁面都是單一檔案(5～12 MB),圖片與音檔已內嵌,不需要其他檔案;檔名不要改,否則切換按鈕和已發出去的連結都會失效。不用登入。
 - 語音:動畫版為 Azure 預錄語音,繁體 `zh-TW-HsiaoChenNeural`(114 句)、简体 `zh-CN-XiaoxiaoNeural`(115 句),語速 -10%,播放時 1.2 倍速。
 - 简体頁的用語已改成大陸習慣說法,截圖取自简体版遊戲。
 - 課程本體在另外兩個儲存庫:繁體 `https://github.com/claudecat30-sys/dino-challenge-logic-island`、简体 `https://github.com/claudecat30-sys/dino-challenge-logic-island-cn`(開啟時需登入)。
