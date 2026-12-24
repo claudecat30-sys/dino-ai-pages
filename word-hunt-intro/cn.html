@@ -86,6 +86,10 @@ body.reading #play{display:none}body.reading #read{display:block}body.reading{ba
  .ln{margin:3px 0}.ln .bb{line-height:1.45!important;font-size:12px;padding:7px 12px;max-width:86%}.ln .av{width:48px;height:58px}
  .card{align-content:start}.card h3{font-size:24px}
 }
+/* 右上角切換按鈕（intro_switch.js） */
+.swTop{position:absolute;top:10px;right:10px;z-index:10;height:34px;padding:0 13px;border-radius:99px;background:rgba(255,255,255,.93);color:#7a3d8c;font-size:15px;font-weight:900;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+@media (max-width:480px),(max-height:480px){.swTop{height:28px;padding:0 10px;font-size:13px;top:6px;right:6px}}
+@media print{.swTop{display:none!important}}
 </style>
 </head>
 <body>
@@ -185,6 +189,27 @@ function togTr(){const on=document.body.classList.toggle("tron");fitSub();try{lo
 $("bTr").onclick=togTr;
 buildRead();layout();dots();togTr();togTr();
 if(location.hash==="#read")document.body.classList.add("reading");
+/* 右上角切換按鈕（intro_switch.js） */
+(function(){
+ const mk=(id,par,txt,fn)=>{const b=document.createElement("button");b.id=id;b.className="swTop";b.textContent=txt;b.onclick=fn;par.appendChild(b);return b};
+ const rects=el=>{const g=document.createRange();g.selectNodeContents(el);return [...g.getClientRects()]};
+ /* 先回到右上角；壓到文字就移到那段文字下面，最多試幾次 */
+ function put(b,els){if(!b||!b.offsetParent)return;b.style.top="";const p=b.offsetParent.getBoundingClientRect();
+  for(let n=0;n<5;n++){const r=b.getBoundingClientRect();let low=0;
+   els.forEach(e=>{if(e&&e.offsetParent)rects(e).forEach(t=>{if(t.width>1&&t.right>r.left-8&&t.left<r.right+8&&t.top<r.bottom+4&&t.bottom>r.top-4)low=Math.max(low,t.bottom)})});
+   if(!low)return;b.style.top=(low-p.top+6)+"px"}}
+ const A=mk("swA",$("stage"),"📖 "+U.read,toRead);
+ function R(){const hd=$("read").querySelector(".rhead");if(!hd)return null;let b=$("swR");if(!b||b.parentNode!==hd)b=mk("swR",hd,"🎬 "+U.anim,()=>$("toAnim").click());return b}
+ let tm=0;
+ function fit(){const st=$("start");put(A,[st.querySelector("h1"),st.querySelector("h2"),$("ttl")]);const b=R();if(b){const hd=b.parentNode;put(b,[hd.querySelector("h1"),hd.querySelector("h2")])}}
+ function soon(){fit();clearTimeout(tm);tm=setTimeout(fit,750)}
+ addEventListener("resize",soon);
+ new MutationObserver(soon).observe($("ttl"),{childList:true,subtree:true,characterData:true,attributes:true});
+ new MutationObserver(soon).observe($("start"),{attributes:true,attributeFilter:["style"]});
+ new MutationObserver(soon).observe(document.body,{attributes:true,attributeFilter:["class"]});
+ new MutationObserver(()=>{if(!$("swR"))soon()}).observe($("read"),{childList:true});
+ soon();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(soon);
+})();
 </script>
 </body>
 </html>
