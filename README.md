@@ -167,7 +167,7 @@
 | 简体中文 · 动画版 | `cn.html` | https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/cn.html |
 | 简体中文 · 阅读版 | `cn-read.html` | https://claudecat30-sys.github.io/dino-ai-pages/logic-island-intro/cn-read.html |
 
-- 動畫版與閱讀版可互相切換(2026-12-24 加上):動畫版的開始畫面右上角、播放列右邊各有一顆「閱讀版」按鈕;閱讀版標題區的標籤下面有一顆「動畫版」按鈕。繁體兩頁互連(`index.html` ⇄ `read.html`),简体兩頁互連(`cn.html` ⇄ `cn-read.html`)。按鈕靠檔名互連,四個檔案要放在同一個資料夾,不要改名。
+- 動畫版與閱讀版可互相切換(2026-12-24 加上):按鈕都在右上角:動畫版的開始畫面與播放時的畫面區右上角各有一顆「閱讀版」按鈕(直拿手機時移到段落標題下方);閱讀版頁首大圖的右上角有一顆「動畫版」按鈕。繁體兩頁互連(`index.html` ⇄ `read.html`),简体兩頁互連(`cn.html` ⇄ `cn-read.html`)。按鈕靠檔名互連,四個檔案要放在同一個資料夾,不要改名。
 - 四個頁面都是單一檔案(5～12 MB),圖片與音檔已內嵌,不需要其他檔案;檔名不要改,否則切換按鈕和已發出去的連結都會失效。不用登入。
 - 語音:動畫版為 Azure 預錄語音,繁體 `zh-TW-HsiaoChenNeural`(114 句)、简体 `zh-CN-XiaoxiaoNeural`(115 句),語速 -10%,播放時 1.2 倍速。
 - 简体頁的用語已改成大陸習慣說法,截圖取自简体版遊戲。
@@ -203,7 +203,7 @@
 | DINO小小繪本家 · 特色介紹閱讀版 | `picture-book-intro/read.html` | https://claudecat30-sys.github.io/dino-ai-pages/picture-book-intro/read.html |
 
 - 資料夾裡有兩個檔案:`index.html`(影片版,約 11.2 MB)、`read.html`(閱讀版,約 8.9 MB),圖片與音檔已內嵌,不需要其他檔案。不用登入。
-- 兩頁可互相切換:影片版播放列右邊有「閱讀版」按鈕,閱讀版底部朗讀列有「影片版」按鈕。按鈕靠檔名互連,兩個檔案要放在同一個資料夾,不要改名。
+- 兩頁可互相切換:按鈕都在右上角:影片版在影片畫面右上角有「閱讀版」按鈕(直拿手機時移到影片上方);閱讀版在頁首大圖右上角有「影片版」按鈕(手機寬度時移到圖上標題招牌的下方)。按鈕靠檔名互連,兩個檔案要放在同一個資料夾,不要改名。
 - 影片版是迪諾和 Bonnie 對話的影片式網頁(繁體中文),開啟後按左下角的播放鈕開始播放。閱讀版可按「全文朗讀」,或點任一段落朗讀。
 - 語音:Azure 預錄語音。影片版迪諾 `zh-TW-YunJheNeural`、Bonnie `zh-TW-HsiaoChenNeural`,109 段,播放時 1.2 倍速;閱讀版 `zh-TW-HsiaoChenNeural`,81 段。找不到音檔的句子會退回瀏覽器內建語音。
 - 遊戲 APP 本體在另一個儲存庫:`https://github.com/claudecat30-sys/dino-little-picture-book`(線上玩 https://claudecat30-sys.github.io/dino-little-picture-book/ )。
