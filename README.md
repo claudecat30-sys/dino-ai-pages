@@ -20,6 +20,7 @@
 | `smart-treasure-hunt-intro/` | DINO益智尋寶 · 特色介紹影片(繁體;迪諾與兔兔對話,預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-23 | `https://claudecat30-sys.github.io/dino-ai-pages/smart-treasure-hunt-intro/` |
 | `way-home-intro/` | 迪諾動腦走回家 · 特色介紹影片(繁體;迪諾與兔兔對話,預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-23 | `https://claudecat30-sys.github.io/dino-ai-pages/way-home-intro/` |
 | `moving-day-intro/` | 迪諾搬家動動腦 · 特色介紹影片(繁體;迪諾與兔兔對話,預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-23 | `https://claudecat30-sys.github.io/dino-ai-pages/moving-day-intro/` |
+| `picture-book-intro/` | DINO小小繪本家 · 特色介紹(繁體;影片版與閱讀版共兩頁,可互相切換;預錄語音;單一檔案,圖片與音檔已內嵌) | 2026-12-24 | `https://claudecat30-sys.github.io/dino-ai-pages/picture-book-intro/` |
 
 ## 發布設定
 
@@ -188,5 +189,22 @@
 - 語音:Azure 預錄語音,迪諾 `zh-TW-YunJheNeural`、兔兔 `zh-TW-HsiaoChenNeural`,語速 -10%,播放時 1.2 倍速。`smart-treasure-hunt-intro` 94 段;`way-home-intro` 與 `moving-day-intro` 各內嵌同一批 58 段(原本是兩個遊戲合在一支影片,已拆成各一支)。找不到音檔的句子會退回瀏覽器內建語音。
 - 截圖取自修正後的遊戲。
 - 這裡只放功能說明,遊戲 APP 本體不在這個儲存庫。
+- 頁面沒有對外連結,也不依賴其他網站或儲存庫。
+- 沒有在實機(平板、iPhone、安卓)上測試。音檔沒有逐句人工試聽。
+
+## picture-book-intro
+
+### 連結
+
+| 頁面 | 檔案 | 線上觀看 |
+|---|---|---|
+| DINO小小繪本家 · 特色介紹影片 | `picture-book-intro/index.html` | https://claudecat30-sys.github.io/dino-ai-pages/picture-book-intro/ |
+| DINO小小繪本家 · 特色介紹閱讀版 | `picture-book-intro/read.html` | https://claudecat30-sys.github.io/dino-ai-pages/picture-book-intro/read.html |
+
+- 資料夾裡有兩個檔案:`index.html`(影片版,約 11.2 MB)、`read.html`(閱讀版,約 8.9 MB),圖片與音檔已內嵌,不需要其他檔案。不用登入。
+- 兩頁可互相切換:影片版播放列右邊有「閱讀版」按鈕,閱讀版底部朗讀列有「影片版」按鈕。按鈕靠檔名互連,兩個檔案要放在同一個資料夾,不要改名。
+- 影片版是迪諾和 Bonnie 對話的影片式網頁(繁體中文),開啟後按左下角的播放鈕開始播放。閱讀版可按「全文朗讀」,或點任一段落朗讀。
+- 語音:Azure 預錄語音。影片版迪諾 `zh-TW-YunJheNeural`、Bonnie `zh-TW-HsiaoChenNeural`,109 段,播放時 1.2 倍速;閱讀版 `zh-TW-HsiaoChenNeural`,81 段。找不到音檔的句子會退回瀏覽器內建語音。
+- 遊戲 APP 本體在另一個儲存庫:`https://github.com/claudecat30-sys/dino-little-picture-book`(線上玩 https://claudecat30-sys.github.io/dino-little-picture-book/ )。
 - 頁面沒有對外連結,也不依賴其他網站或儲存庫。
 - 沒有在實機(平板、iPhone、安卓)上測試。音檔沒有逐句人工試聽。
